@@ -1,4 +1,4 @@
-def parse_grid(filename: str) -> list[list[int]]:
+def parse_grid(filename: str) -> list[list[str]]:
     """
     Parse the input into 2d grid
     """
